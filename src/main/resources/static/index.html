@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLCABLE - Gestión de clientes</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <aside class="menu-lateral">
+        <h2>COLCABLE</h2>
+
+        <nav>
+            <a href="/" class="activo">Clientes</a>
+        </nav>
+    </aside>
+
+    <main class="contenido">
+
+        <header>
+            <div>
+                <h1>Gestión de clientes</h1>
+                <p>Administración de clientes de COLCABLE.</p>
+            </div>
+
+            <button id="nuevoCliente" type="button">
+                + Nuevo cliente
+            </button>
+        </header>
+
+        <p id="mensaje" role="status" hidden></p>
+
+        <section id="formularioCliente" class="panel" hidden>
+
+            <h2 id="tituloFormulario">Registrar cliente</h2>
+
+            <form id="formCliente">
+
+                <input type="hidden" id="idCliente">
+
+                <div class="campos">
+
+                    <div>
+                        <label for="tipoDocumento">Tipo de documento</label>
+                        <select id="tipoDocumento" required>
+                            <option value="">Seleccionar</option>
+                            <option value="CC">Cédula de ciudadanía</option>
+                            <option value="CE">Cédula de extranjería</option>
+                            <option value="NIT">NIT</option>
+                            <option value="TI">Tarjeta de identidad</option>
+                            <option value="PAS">Pasaporte</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="numeroDocumento">Número de documento</label>
+                        <input type="text" id="numeroDocumento"
+                               maxlength="20" required>
+                    </div>
+
+                    <div>
+                        <label for="nombre">Nombres</label>
+                        <input type="text" id="nombre"
+                               maxlength="100" required>
+                    </div>
+
+                    <div>
+                        <label for="apellido">Apellidos</label>
+                        <input type="text" id="apellido"
+                               maxlength="100" required>
+                    </div>
+
+                    <div>
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" maxlength="15">
+                    </div>
+
+                    <div>
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" maxlength="100">
+                    </div>
+
+                    <div>
+                        <label for="direccion">Dirección</label>
+                        <input type="text" id="direccion" maxlength="150">
+                    </div>
+
+                    <div>
+                        <label for="estado">Estado</label>
+                        <select id="estado">
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="acciones-formulario">
+                    <button type="submit">Guardar cliente</button>
+                    <button type="button" id="cancelar" class="secundario">
+                        Cancelar
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="panel">
+
+            <h2>Listado de clientes</h2>
+
+            <input type="search" id="buscarCliente"
+                   placeholder="Buscar por nombre o documento"
+                   aria-label="Buscar cliente">
+
+            <div class="tabla-contenedor">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Documento</th>
+                            <th>Nombre</th>
+                            <th>Teléfono</th>
+                            <th>Correo</th>
+                            <th>Dirección</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaClientes"></tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
