@@ -52,3 +52,30 @@ su correcto funcionamiento desde Java y la interfaz web.
 ## Repositorio
 
 https://github.com/Cvaz182/Colcable
+
+## Evidencia AA2-EV02 - Codificación del módulo web con Servlets
+
+Se implementó el módulo de gestión de clientes de COLCABLE
+mediante Java Servlets, JSP, HTML y JDBC, conservando los
+diseños y la base de datos desarrollados anteriormente.
+
+### Funcionalidades implementadas
+
+- Registro de clientes.
+- Consulta de clientes mediante el método GET.
+- Registro, actualización y eliminación mediante el método POST.
+- Formularios HTML integrados con Servlets.
+- Visualización de información mediante JSP y JSTL.
+- Conexión a la base de datos MySQL.
+- Control de versiones mediante Git y GitHub.
+
+### Ejecución
+
+1. Verificar que MySQL esté funcionando.
+2. Configurar la variable de entorno DB_PASSWORD.
+3. Ejecutar el comando .\mvnw.cmd spring-boot:run
+4. Ingresar a http://localhost:8080/clientes
+
+### Rama de desarrollo
+
+feature/clientes-servlets

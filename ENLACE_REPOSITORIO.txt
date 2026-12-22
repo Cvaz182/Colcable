@@ -1,6 +1,1 @@
-Aprendiz: Joan Sebastián Alzate Gil
-Evidencia: AA2-EV01
-Proyecto: COLCABLE - Módulo de clientes
-
-Repositorio GitHub:
-https://github.com/Cvaz182/Colcable
+https://github.com/Cvaz182/Colcable/tree/feature/clientes-servlets
